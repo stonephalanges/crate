@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "updated": "2026-11-29",
+  "albums": [
+    {
+      "slug": "humans-are-not-equal-to-automatons-soundtrack",
+      "title": "Humans Are != Automatons Soundtrack",
+      "artist": "Stone Phalanges",
+      "year": 2024,
+      "genre": "Electronic",
+      "cover": "Humans Are Not Equal To Automatons - Soundtrack/cover.png",
+      "tracks": [
+        {
+          "track": 1,
+          "title": "Main Theme",
+          "duration": 89,
+          "bytes": 3931361,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/01-Main-Theme.mp3"
+        },
+        {
+          "track": 2,
+          "title": "Get Home With Rayguns",
+          "duration": 115,
+          "bytes": 4950759,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/02-Get-Home-With-Rayguns.mp3"
+        },
+        {
+          "track": 3,
+          "title": "Stef Theme",
+          "duration": 48,
+          "bytes": 2281261,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/03-Stef-Theme.mp3"
+        },
+        {
+          "track": 4,
+          "title": "We Got You",
+          "duration": 78,
+          "bytes": 3468434,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/04-We-Got-You.mp3"
+        },
+        {
+          "track": 5,
+          "title": "What Have They Done",
+          "duration": 91,
+          "bytes": 4001325,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/05-What-Have-They-Done.mp3"
+        },
+        {
+          "track": 6,
+          "title": "Kid Human Theme",
+          "duration": 109,
+          "bytes": 4717942,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/06-Kid-Human-Theme.mp3"
+        },
+        {
+          "track": 7,
+          "title": "Some Action",
+          "duration": 94,
+          "bytes": 4116615,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/07-Some-Action.mp3"
+        },
+        {
+          "track": 8,
+          "title": "Lazy Look",
+          "duration": 92,
+          "bytes": 4044119,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/08-Lazy-Look.mp3"
+        },
+        {
+          "track": 9,
+          "title": "Charlie Theme",
+          "duration": 84,
+          "bytes": 3728835,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/09-Charlie-Theme.mp3"
+        },
+        {
+          "track": 10,
+          "title": "Goin Crazy",
+          "duration": 83,
+          "bytes": 3688554,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/10-Goin-Crazy.mp3"
+        },
+        {
+          "track": 11,
+          "title": "Danger Space Robot",
+          "duration": 87,
+          "bytes": 3825930,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/11-Danger-Space-Robot.mp3"
+        },
+        {
+          "track": 12,
+          "title": "Sad Theme",
+          "duration": 64,
+          "bytes": 2907201,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/12-Sad-Theme.mp3"
+        },
+        {
+          "track": 13,
+          "title": "CapAthena Theme",
+          "duration": 106,
+          "bytes": 4599531,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/13-CapAthena-Theme.mp3"
+        },
+        {
+          "track": 14,
+          "title": "Podunk",
+          "duration": 107,
+          "bytes": 4625039,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/14-Podunk.mp3"
+        },
+        {
+          "track": 15,
+          "title": "CapAthena-Think",
+          "duration": 46,
+          "bytes": 2180586,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/15-CapAthena-Think.mp3"
+        },
+        {
+          "track": 16,
+          "title": "Just A Normal Day",
+          "duration": 54,
+          "bytes": 2516149,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/16-Just A-Normal-Day.mp3"
+        },
+        {
+          "track": 17,
+          "title": "A Song For Commodore",
+          "duration": 77,
+          "bytes": 3423992,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/17-A-Song-For-Commodore.mp3"
+        },
+        {
+          "track": 18,
+          "title": "Another Level",
+          "duration": 62,
+          "bytes": 2840388,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/18-Another-Level.mp3"
+        },
+        {
+          "track": 19,
+          "title": "Hopefully The Former",
+          "duration": 100,
+          "bytes": 4353754,
+          "audio": "Humans Are Not Equal To Automatons - Soundtrack/19-hopefully-The-Former.mp3"
+        }
+      ],
+      "extras": [
+        "Humans Are Not Equal To Automatons - Soundtrack/Folder.jpg",
+        "Humans Are Not Equal To Automatons - Soundtrack/AlbumArtSmall.jpg"
+      ]
+    },
+    {
+      "slug": "i-should-be-drawing",
+      "title": "I Should Be Drawing",
+      "artist": "Stone Phalanges",
+      "year": 2024,
+      "genre": "Hip-Hop",
+      "cover": "I-Should-Be-Drawing/I-Should-Be-Drawing-Cover.png",
+      "tracks": [
+        {
+          "track": 1,
+          "title": "Pretty Bad",
+          "duration": 44,
+          "bytes": 1928941,
+          "audio": "I-Should-Be-Drawing/01-Pretty-Bad.mp3"
+        },
+        {
+          "track": 2,
+          "title": "The Kiiing",
+          "duration": 65,
+          "bytes": 2761175,
+          "audio": "I-Should-Be-Drawing/02-the-kiiing.mp3"
+        },
+        {
+          "track": 3,
+          "title": "Automaton Barrier",
+          "duration": 104,
+          "bytes": 2655848,
+          "audio": "I-Should-Be-Drawing/03-Automaton-Barrier.mp3"
+        },
+        {
+          "track": 4,
+          "title": "No Performance",
+          "duration": 154,
+          "bytes": 6322145,
+          "audio": "I-Should-Be-Drawing/04-No-performance.mp3"
+        },
+        {
+          "track": 5,
+          "title": "Tout En Tout Est Loop",
+          "duration": 144,
+          "bytes": 2486614,
+          "audio": "I-Should-Be-Drawing/05-tout-en-tout-est-loop.mp3"
+        },
+        {
+          "track": 6,
+          "title": "I Can't Tank Your Play",
+          "duration": 91,
+          "bytes": 3067084,
+          "audio": "I-Should-Be-Drawing/06-I-Can-Take-Your-Pain-Away.mp3"
+        },
+        {
+          "track": 7,
+          "title": "I Should Be Drawing (Radio Version)",
+          "duration": 71,
+          "bytes": 3004844,
+          "audio": "I-Should-Be-Drawing/07-I-Should-Be-Drawing.mp3"
+        },
+        {
+          "track": 8,
+          "title": "You Can Store It Forever",
+          "duration": 119,
+          "bytes": 4900631,
+          "audio": "I-Should-Be-Drawing/08-You-Can-Store-it-Forever.mp3"
+        }
+      ]
+    },
+    {
+      "slug": "investments-in-interstellar-rail",
+      "title": "Investments In Interstellar Rail",
+      "artist": "Stone Phalanges",
+      "year": 2024,
+      "genre": "Hip-Hop",
+      "cover": "Investments In Interstellar Rail/Investments-In-Interstellar-Rail-cover.jpg",
+      "tracks": [
+        {
+          "track": 1,
+          "title": "Awaiting Remarks From King Phalanges",
+          "duration": 352,
+          "bytes": 16506093,
+          "audio": "Investments In Interstellar Rail/awaiting-remarks-from-king-phalanges-0723.mp3"
+        },
+        {
+          "track": 2,
+          "title": "Address Regarding Investments In Interstellar Rail",
+          "duration": 550,
+          "bytes": 24432162,
+          "audio": "Investments In Interstellar Rail/Address-Regarding-Investments-In-Interstellar-Rail-0723.mp3"
+        },
+        {
+          "track": 3,
+          "title": "Episode 274",
+          "duration": 939,
+          "bytes": 39982503,
+          "audio": "Investments In Interstellar Rail/Episode-274-0723.mp3"
+        }
+      ]
+    },
+    {
+      "slug": "powers-that-physically-manifest-things",
+      "title": "Powers That Physically Manifest Things",
+      "artist": "Stone Phalanges",
+      "year": 2024,
+      "genre": "Hip-Hop",
+      "cover": "Powers That Physically Manifest Things/small/powers-that-physically-manafest-things-cover.jpg",
+      "tracks": [
+        {
+          "track": 1,
+          "title": "In Your Hands",
+          "duration": 119,
+          "bytes": 2922196,
+          "audio": "Powers That Physically Manifest Things/small/01-In-Your-Hands_1.mp3"
+        },
+        {
+          "track": 2,
+          "title": "Kicking Rocks On The Moon",
+          "duration": 91,
+          "bytes": 2476018,
+          "audio": "Powers That Physically Manifest Things/small/02-Kicking-Rocks-On-The-Moon_1.mp3"
+        },
+        {
+          "track": 3,
+          "title": "They Can't Rap",
+          "duration": 66,
+          "bytes": 2070493,
+          "audio": "Powers That Physically Manifest Things/small/03-They-Can_t-Rap_1.mp3"
+        },
+        {
+          "track": 4,
+          "title": "Cheese On The Moon",
+          "duration": 92,
+          "bytes": 2489829,
+          "audio": "Powers That Physically Manifest Things/small/04-Cheese-On-The-Moon_1.mp3"
+        },
+        {
+          "track": 5,
+          "title": "Megatons Of Dynamite",
+          "duration": 82,
+          "bytes": 2329807,
+          "audio": "Powers That Physically Manifest Things/small/05-Megatons-Of-Dynamite_1.mp3"
+        },
+        {
+          "track": 6,
+          "title": "Castle",
+          "duration": 63,
+          "bytes": 2019123,
+          "audio": "Powers That Physically Manifest Things/small/06-Castle_1.mp3"
+        },
+        {
+          "track": 7,
+          "title": "Ma Crew",
+          "duration": 146,
+          "bytes": 3346229,
+          "audio": "Powers That Physically Manifest Things/small/07-Ma-Crew_1.mp3"
+        },
+        {
+          "track": 8,
+          "title": "Moon Steppers",
+          "duration": 135,
+          "bytes": 3179585,
+          "audio": "Powers That Physically Manifest Things/small/08-Moon-Steppers_1.mp3"
+        },
+        {
+          "track": 9,
+          "title": "Cheese On The Moon 2",
+          "duration": 54,
+          "bytes": 1873231,
+          "audio": "Powers That Physically Manifest Things/small/09-Cheese-On-The-Moon-2_1.mp3"
+        },
+        {
+          "track": 10,
+          "title": "Castle 2",
+          "duration": 82,
+          "bytes": 2325945,
+          "audio": "Powers That Physically Manifest Things/small/10-Castle-2_1.mp3"
+        },
+        {
+          "track": 11,
+          "title": "Gangster Craters",
+          "duration": 77,
+          "bytes": 2248009,
+          "audio": "Powers That Physically Manifest Things/small/11-Gangster-Craters_1.mp3"
+        },
+        {
+          "track": 12,
+          "title": "Never Back Down",
+          "duration": 154,
+          "bytes": 3479495,
+          "audio": "Powers That Physically Manifest Things/small/12-Never-Back-Down_1.mp3"
+        },
+        {
+          "track": 13,
+          "title": "Plan 9",
+          "duration": 73,
+          "bytes": 2177717,
+          "audio": "Powers That Physically Manifest Things/small/13-Plan-9_1.mp3"
+        },
+        {
+          "track": 14,
+          "title": "Automaton Barriers",
+          "duration": 71,
+          "bytes": 2148941,
+          "audio": "Powers That Physically Manifest Things/small/14-Automaton-Barriers_1.mp3"
+        },
+        {
+          "track": 15,
+          "title": "Moon Nation",
+          "duration": 71,
+          "bytes": 2153151,
+          "audio": "Powers That Physically Manifest Things/small/15-Moon-Nation_1.mp3"
+        },
+        {
+          "track": 16,
+          "title": "No Performance",
+          "duration": 76,
+          "bytes": 2224581,
+          "audio": "Powers That Physically Manifest Things/small/16-No-Performance_1.mp3"
+        },
+        {
+          "track": 17,
+          "title": "Stone",
+          "duration": 153,
+          "bytes": 3466803,
+          "audio": "Powers That Physically Manifest Things/small/17-Stone_1.mp3"
+        },
+        {
+          "track": 18,
+          "title": "KROTM 2",
+          "duration": 81,
+          "bytes": 2304055,
+          "audio": "Powers That Physically Manifest Things/small/18-KROTM-2_1.mp3"
+        },
+        {
+          "track": 19,
+          "title": "Let Me Rephrase(COTM3)",
+          "duration": 122,
+          "bytes": 2961109,
+          "audio": "Powers That Physically Manifest Things/small/19-Let-Me-Rephrase(COTM3)_1.mp3"
+        },
+        {
+          "track": 20,
+          "title": "Armada",
+          "duration": 232,
+          "bytes": 4732469,
+          "audio": "Powers That Physically Manifest Things/small/20-Armada_1.mp3"
+        }
+      ],
+      "extras": [
+        "Powers That Physically Manifest Things/small/Powers-That-Physically-Manifest-Things-Back-Cover.jpg",
+        "Powers That Physically Manifest Things/small/Powers-That-Physically-Manifest-Things-Booklet.pdf",
+        "Powers That Physically Manifest Things/small/Stupid-Sticker.jpg"
+      ]
+    }
+  ]
+}

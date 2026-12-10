@@ -1,0 +1,83 @@
+{
+  "name": "Crate",
+  "short_name": "Crate",
+  "description": "Your music library, streamed from Google Drive.",
+  "start_url": "./#/home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121A2E",
+  "theme_color": "#121A2E",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Recently added",
+      "short_name": "Added",
+      "description": "Albums newly added to your library",
+      "url": "./#/playlist/added",
+      "icons": [
+        {
+          "src": "icons/shortcut-added.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Recently played",
+      "short_name": "Played",
+      "description": "Albums and playlists you played lately",
+      "url": "./#/playlist/recent",
+      "icons": [
+        {
+          "src": "icons/shortcut-played.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Pinned",
+      "short_name": "Pinned",
+      "description": "Your pinned albums and playlists",
+      "url": "./#/pinned",
+      "icons": [
+        {
+          "src": "icons/shortcut-pinned.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Something new",
+      "short_name": "New",
+      "description": "Albums you haven't played yet",
+      "url": "./#/picks",
+      "icons": [
+        {
+          "src": "icons/shortcut-new.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

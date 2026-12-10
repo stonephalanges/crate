@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 export const CONFIG = {
   // OAuth 2.0 Client ID from Google Cloud Console (Web application type)
-  CLIENT_ID: '494780493104-22n8eik3o0tgffpdhbbejkpfa27bgb0p.apps.googleusercontent.com',
+  CLIENT_ID: '[]',
 
   // Name of the Drive folder that holds your music. Crate looks for it at the
   // top level of My Drive first, then anywhere. You can also pick a different

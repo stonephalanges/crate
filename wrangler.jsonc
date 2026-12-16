@@ -1,0 +1,19 @@
+{
+  "name": "live-ws",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-16",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "LIVE_HUB",
+        "class_name": "LiveHub"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["LiveHub"]
+    }
+  ]
+}
